@@ -13,7 +13,7 @@ from turtle import *
 from freegames import line
 
 
-def grid():
+def grid():#Parametros del cuadro
     """Draw tic-tac-toe grid."""
     line(-67, 200, -67, -200)
     line(67, 200, 67, -200)
@@ -23,12 +23,14 @@ def grid():
 
 def drawx(x, y):
     """Draw X player."""
+    color ("red")
     line(x, y, x + 133, y + 133)
     line(x, y + 133, x + 133, y)
 
 
 def drawo(x, y):
     """Draw O player."""
+    color(blue)
     up()
     goto(x + 67, y + 5)
     down()
